@@ -1,6 +1,7 @@
 # Виртуальное окружение
 env/
 venv/
+.env
 *.env
 *.pyenv
 
@@ -18,6 +19,7 @@ __pycache__/
 *.bak
 *.swp
 tmp_data.txt
+
 
 # Системные файлы
 Thumbs.db  # Windows
